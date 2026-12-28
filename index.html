@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoSuRe - Hệ thống AI giám sát container và quản lý tự động báo cáo cho cảng vụ</title>
+<meta property="og:title" content="CoSuRe - Hệ thống AI giám sát container"><meta property="og:image" content="https://nguyendevo.github.io/CoSuRe/icon.png">
+<meta name="description" content="CoSuRe dùng AI kiểm tra vết móp, thủng, rỉ sét và đọc mã container từ bốn camera. Tải về, cài đặt và dùng ngay trên Windows.">
+<link rel="icon" href="icon.png">
+<style>
+:root{--ink:#1a1a1a;--soft:#595959;--lime:#1f4fd8;--orange:#f26b1d;--bg:#fff;--card:#f4f4f2;--line:#dededb}
+*{box-sizing:border-box}
+body{margin:0;font:17px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding:22px 0;font-weight:700;font-size:20px}
+header img{width:36px;height:36px}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.1;letter-spacing:-.02em;margin:36px 0 18px;max-width:24ch;text-wrap:balance}
+.lead{font-size:20px;color:var(--soft);max-width:56ch;margin:0 0 30px}
+.get{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
+.btn{display:inline-block;background:var(--lime);color:#fff;font-weight:700;font-size:19px;padding:16px 30px;border-radius:14px;text-decoration:none}
+.btn:hover{background:#183fb0}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--orange);outline-offset:3px}
+.meta{color:var(--soft);font-size:15px}
+#notwin{display:none;margin:18px 0 0;padding:12px 16px;border-radius:12px;background:#fef0e5;max-width:60ch}
+figure{margin:48px 0 0}
+figure img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--line)}
+figcaption{color:var(--soft);font-size:15px;margin-top:10px}
+section{margin-top:76px}
+h2{font-size:30px;line-height:1.2;letter-spacing:-.01em;margin:0 0 22px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:18px;margin:0;padding:0;list-style:none}
+.grid li{background:var(--card);border-radius:16px;padding:22px 24px}
+.grid h3{margin:0 0 6px;font-size:19px}
+.grid p{margin:0;color:var(--soft)}
+.warn{background:var(--ink);color:#fff;border-radius:16px;padding:24px 28px;margin-top:18px}
+.warn h3{margin:0 0 6px;font-size:19px;color:#9cc4ff}
+.warn p{margin:0;max-width:75ch}
+dl{display:grid;grid-template-columns:max-content 1fr;gap:10px 28px;margin:0}
+dt{font-weight:600}dd{margin:0;color:var(--soft);min-width:0}
+code{font:14px/1.5 Consolas,monospace;overflow-wrap:anywhere}
+footer{margin-top:80px;padding:24px 0 40px;border-top:1px solid var(--line);color:var(--soft);font-size:15px}
+@media(max-width:560px){dl{grid-template-columns:1fr;gap:2px}dd{margin-bottom:12px}.btn{width:100%;text-align:center}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><img src="icon.png" alt="">CoSuRe</header>
+<main>
+<h1>Hệ thống AI giám sát container và quản lý tự động báo cáo cho cảng vụ</h1>
+<p class="lead">CoSuRe xem bốn camera cùng lúc, khoanh vết móp, thủng, rỉ sét và đọc mã container. Tải về, cài đặt rồi mở lên là dùng được.</p>
+<div class="get">
+  <!-- Link này luôn trỏ tới bản mới nhất trên GitHub Releases. -->
+  <a class="btn" href="https://github.com/nguyendevo/CoSuRe/releases/latest/download/CoSuRe-Setup.exe">Tải cho Windows</a>
+  <span class="meta">Phiên bản 1.1.0 · <span data-size>287 MB</span> · Windows 10, 11 (64-bit)</span>
+</div>
+<p id="notwin">CoSuRe chỉ chạy trên Windows. Hãy mở trang này trên máy tính Windows để tải và cài đặt.</p>
+<figure><img src="app.png" width="956" height="643" alt="Màn hình CoSuRe hiển thị bốn camera, AI đang khoanh các vết hư hỏng trên container"><figcaption>Camera AI đang chạy trên bốn video mô phỏng đi kèm ứng dụng.</figcaption></figure>
+
+<section>
+<h2>Cài đặt trong ba bước</h2>
+<ol class="grid">
+<li><h3>1. Tải file</h3><p>Bấm nút tải ở trên và đợi <b>CoSuRe-Setup.exe</b> tải xong.</p></li>
+<li><h3>2. Cài đặt</h3><p>Nhấp đúp vào file vừa tải, bấm Tiếp rồi Cài đặt. Không cần quyền quản trị.</p></li>
+<li><h3>3. Mở CoSuRe</h3><p>Phần AI tự bật cùng ứng dụng sau vài giây. Bấm <b>Camera AI</b> để xem kết quả.</p></li>
+</ol>
+<div class="warn"><h3>Windows hiện "Windows protected your PC"?</h3><p>Cảnh báo này xuất hiện vì file cài đặt chưa có chữ ký số. Nếu bạn tải file từ chính trang này, bấm <b>More info</b> rồi <b>Run anyway</b>. Muốn chắc chắn, hãy so mã SHA-256 bên dưới trước khi mở.</p></div>
+</section>
+
+<section>
+<h2>Thông tin thêm</h2>
+<dl>
+<dt>Hệ điều hành</dt><dd>Windows 10 (1809) hoặc Windows 11, bản 64-bit</dd>
+<dt>Dung lượng trống</dt><dd>Khoảng 1 GB khi cài</dd>
+<dt>Card đồ hoạ</dt><dd>Không cần, AI chạy bằng CPU</dd>
+<dt>Internet</dt><dd>Chỉ cần để tải về và khi gửi cảnh báo Telegram</dd>
+<dt>Gỡ cài đặt</dt><dd>Settings, Apps, Installed apps, CoSuRe, Uninstall</dd>
+<dt>SHA-256</dt><dd><code data-sha>f90af6f49746852f27459573b44b3ab55b4ec63f502238f71117a593e039df1f</code></dd>
+</dl>
+</section>
+</main>
+<footer>CoSuRe 1.1.0</footer>
+</div>
+<script>if(!/Windows NT/.test(navigator.userAgent))document.getElementById('notwin').style.display='block'</script>
+</body>
+</html>
